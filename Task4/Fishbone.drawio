@@ -1,0 +1,79 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram name="Страница-1" id="by98Uk4j1QMwoM0UvoUq">
+    <mxGraphModel dx="2946" dy="1201" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aVXP970EARdUMNCVa3AJ-2" parent="1" style="triangle;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 19px;&quot;&gt;Срыв сроков&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Утечки данных&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Низкая&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;производительность&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Плохой UX&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="465" width="333" x="1137" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-1" parent="1" style="triangle;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="340" width="190" x="310" y="422.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="42" width="42" x="1260" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-4" edge="1" parent="1" source="aVXP970EARdUMNCVa3AJ-1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="aVXP970EARdUMNCVa3AJ-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="850" y="495" as="sourcePoint" />
+            <mxPoint x="900" y="445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1090" y="590" as="sourcePoint" />
+            <mxPoint x="880" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="880" y="590" as="sourcePoint" />
+            <mxPoint x="670" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="660" y="590" as="sourcePoint" />
+            <mxPoint x="450" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-12" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1090" y="595" as="sourcePoint" />
+            <mxPoint x="880" y="825" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-15" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="880" y="595" as="sourcePoint" />
+            <mxPoint x="670" y="825" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-16" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="660" y="595" as="sourcePoint" />
+            <mxPoint x="450" y="825" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Персонал&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Сопротивление изменениям&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Недостаточное обучение пользователей&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Недостаточные компетенции команды разработки&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Недостаточное количество разработчиков&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="880" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Инфраструктура&lt;/span&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Недостаточные мощности для новой системы&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Отсутствие резервных мощностей&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="660" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;ПО&lt;/span&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Выбраны необоснованно сложные в интеграции и настройке решения&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Используется устаревшее или небезопасное ПО&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Выбрраны слишком дорогие решения, оттягивающие на себя бюджет&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="440" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Процессы&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Отсутствие понимания целей и средств их достижения в команде&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Чрезмерный контроль со стороны управления&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Частые изменения целей и планов&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Плохо подобранный под команду или задачу флоу разработки&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="880" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Код&lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;font&gt;Отсутствие / недостаточность тестирования&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;Сложный/ручной деплой&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;Отсутствие документации&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font&gt;Зоопарк разнообразных технологий&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="660" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="aVXP970EARdUMNCVa3AJ-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Форс-мажор&lt;/span&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Изменения в законодательстве&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Болезнь ключевых сотрудников&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Сокращение финансирования&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="210" x="440" y="830" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
